@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+@import url('https://fonts.cdnfonts.com/css/harry-potter');
+
+body{
+    background-color: rgb(102, 93, 181);
+    color: aliceblue;
+    margin: 20px;
+}
+
+#cabeçalho{
+        color: rgb(102, 58, 206);
+        text-align: center;
+        border-radius: 10px;
+        background-color: rgb(255, 255, 255);
+        padding: 10px;
+        font-family: "Comfortaa", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: <weight>;
+        font-style: normal;
+}
+
+a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+.titulo_principal{
+        font-style: italic;/* Define o estilo da fonte */
+        font-weight: lighter;/* peso da fonte */
+        font-family: "Dancing Script", cursive;
+        font-optical-sizing: auto;
+        font-weight: <weight>;
+        font-style: normal;
+
+}
+
+.titulo2{
+    color: rgb(98, 48, 213);
+}
+
+.Box1{
+    background-color: rgb(133, 116, 228);
+    margin-top: 30px;
+    padding: 10px;
+    border-radius: 10px;
+    font-family: 'Harry Potter', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p{
+    font-size: 1.5em;
+}
+
+

@@ -1,0 +1,26 @@
+/* pseudoclasses e pseudoelementos*/
+
+.surpresa{
+    background-color: crimson;
+    color: aliceblue;
+    width: 250px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.surpresa> p {
+    display: none;
+}
+
+.surpresa:hover > p{
+    display: inline;
+}
+
+img{
+    width: 250px;
+}
+ 
+img:hover{
+    width: 350px;
+}
